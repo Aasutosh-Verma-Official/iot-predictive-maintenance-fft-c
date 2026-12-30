@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+c_core/src/*.o
+c_core/libpdm_fft.so
+c_core/test_c_core
+c_core/test_c_core_asan
+*.tmp
+.DS_Store
